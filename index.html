@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lalith Heart & Lungs Hospital — Narsapur</title>
+  <meta name="description" content="Lalith Heart and Lungs Hospital — Expert Cardiology & Pulmonology care in Narsapur, Mogalthur & Palakol. Dr. Yudhistar Siripurapu, MD Pulmonology, DM Cardiology." />
+  <meta name="theme-color" content="#0077b6" />
+
+  <!-- LocalBusiness JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Lalith Heart and Lungs Hospital",
+    "image": "./logo.png",
+    "telephone": "+919281469455",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Meka Vari Complex, Narsapur",
+      "addressLocality": "Narsapur",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "534275",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Narsapur","Mogalthur","Palakol"],
+    "priceRange": "₹₹",
+    "url": "https://lalithheartandlungshospital.com"
+  }
+  </script>
+
+  <style>
+    :root{--blue:#0077b6;--dark:#0b2330;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Arial;color:#062e3b}
+    a{color:var(--blue)}
+    header{position:fixed;inset:0 0 auto 0;background:#fff;border-bottom:1px solid #e6eef3;backdrop-filter:blur(6px);z-index:40}
+    .nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:48px;width:48px;object-fit:contain;border-radius:8px}
+    nav ul{display:flex;gap:18px;align-items:center;margin:0;padding:0;list-style:none}
+    nav a{font-weight:600;text-decoration:none;color:#073b47}
+    .hero{padding-top:88px;background:linear-gradient(180deg,rgba(0,119,182,0.06),#fff);}
+    .hero-inner{max-width:1100px;margin:0 auto;padding:48px 20px;display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    .hero-left h1{font-size:1.8rem;margin:0;color:var(--dark)}
+    .tag{color:var(--blue);font-weight:700;margin-top:8px}
+    .hero-cta{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn.ghost{background:#fff;border:1px solid var(--blue);color:var(--blue)}
+    .hero-right{display:flex;justify-content:center}
+    .portrait{width:320px;border-radius:12px;box-shadow:0 10px 30px rgba(3,33,50,0.12);overflow:hidden}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+    section{max-width:1100px;margin:48px auto;padding:0 20px}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 6px 18px rgba(3,33,50,0.06)}
+    h2{margin-top:0;color:var(--dark)}
+    p.lead{color:var(--muted)}
+
+    .services .icon{height:56px;width:56px;border-radius:10px;background:linear-gradient(135deg,rgba(0,119,182,0.12),rgba(0,119,182,0.06));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--blue);font-size:20px}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 380px;gap:18px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef3;margin-bottom:10px}
+    form button{background:var(--blue);color:#fff;padding:10px 14px;border-radius:8px;border:0;font-weight:700}
+
+    footer{background:#032026;color:#cfeff6;padding:28px 20px;margin-top:36px}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+
+    /* WhatsApp floating */
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:#25d366;border-radius:999px;padding:14px;box-shadow:0 8px 22px rgba(3,33,50,0.18);z-index:60}
+    .whatsapp a{color:#fff;font-weight:700;text-decoration:none}
+
+    @media(max-width:900px){.hero-inner{grid-template-columns:1fr;}.hero-right{order:-1}.contact-grid{grid-template-columns:1fr}.nav{padding:8px}.brand img{height:40px;width:40px}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <img src="./logo.png" alt="Lalith Logo" />
+      <div>
+        <div style="font-weight:800">Lalith Heart & Lungs Hospital</div>
+        <div style="font-size:12px;color:var(--muted)">Narsapur • Cardiology & Pulmonology</div>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home" onclick="scrollToId(event,'home')">Home</a></li>
+        <li><a href="#about" onclick="scrollToId(event,'about')">About</a></li>
+        <li><a href="#services" onclick="scrollToId(event,'services')">Services</a></li>
+        <li><a href="#testimonials" onclick="scrollToId(event,'testimonials')">Testimonials</a></li>
+        <li><a href="#contact" onclick="scrollToId(event,'contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <h1>Dr. Yudhistar Siripurapu</h1>
+      <div class="tag">MD (Pulmonology) — Andhra Medical College, Vizag · DM (Cardiology) — Osmania Medical College, Hyderabad</div>
+      <p class="lead">Expert Cardiology & Pulmonology care for Narsapur, Mogalthur & Palakol. Compassionate outpatient and emergency services with modern diagnostics.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://wa.me/919281469455" target="_blank">📱 WhatsApp &nbsp; Message</a>
+        <a class="btn ghost" href="tel:+919281469455">📞 Call Now</a>
+        <a class="btn" href="https://maps.app.goo.gl/68oTryxETTRC8Pmw5?g_st=aw" target="_blank">📍 Get Directions</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="portrait">
+        <img src="./doctor.jpg" alt="Dr Yudhistar Siripurapu" />
+      </div>
+    </div>
+  </div>
+</main>
+
+<section id="about">
+  <h2>About The Doctor</h2>
+  <p class="lead">Dr. Yudhistar Siripurapu is a dual-trained specialist in pulmonology and cardiology. He completed MD Pulmonology at Andhra Medical College, Vizag, and DM Cardiology at Osmania Medical College, Hyderabad. He leads Lalith Heart & Lungs Hospital with a patient-first approach and evidence-based care.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="card-grid services">
+    <div class="card">
+      <div class="icon">❤</div>
+      <h3>Cardiology</h3>
+      <p>ECG, Echo, TMT, Heart attack management, Hypertension care, Preventive cardiology.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🫁</div>
+      <h3>Pulmonology</h3>
+      <p>PFT, Bronchoscopy, Asthma & COPD management, Tuberculosis care, Sleep apnea evaluation.</p>
+    </div>
+    <div class="card">
+      <h3>Emergency Care</h3>
+      <p>Immediate evaluation and stabilization for cardiac and respiratory emergencies.</p>
+    </div>
+    <div class="card">
+      <h3>Preventive Health</h3>
+      <p>Health check packages, lifestyle counseling, smoking cessation programs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>Patient Testimonials</h2>
+  <div class="card-grid">
+    <div class="card testimonial">“Good treatment. We satisfied.” — Lakshmi Pati</div>
+    <div class="card testimonial">“One of the best hospital in Narsapur. Best treatment and reasonable cost.” — Sekhar RJY</div>
+    <div class="card testimonial">“Friendly nature, best treatment, good receiving.” — Putti Pandu Rangarao</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Visit</h2>
+  <div class="contact-grid">
+    <div>
+      <p><strong>Address:</strong> Meka Vari Complex, Narsapur, Andhra Pradesh 534275</p>
+      <p><strong>Phone:</strong> <a href="tel:+919281469455">+91 92814 69455</a></p>
+      <p><strong>Email:</strong> <a href="mailto:lalithheartandlungshospital@gmail.com">lalithheartandlungshospital@gmail.com</a></p>
+      <p><strong>Timings:</strong> Mon–Sat 9:00 AM – 7:00 PM · Sun Closed</p>
+
+      <h3 style="margin-top:18px">Book an Appointment</h3>
+      <!-- Formspree endpoint included -->
+      <form id="contactForm" action="https://formspree.io/f/mblkqzyb" method="POST">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="tel" name="phone" placeholder="Phone number" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="4" placeholder="Brief reason for appointment" required></textarea>
+        <button type="submit">Send Request</button>
+      </form>
+    </div>
+
+    <div>
+      <div style="border-radius:10px;overflow:hidden;box-shadow:0 8px 22px rgba(3,33,50,0.08)">
+        <iframe width="100%" height="320" style="border:0" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3804.123456789!2d81.706!3d16.433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37d9558c3015e9%3A0xd6e0b94526863737!2sLalith%20Heart%20and%20Lungs%20hospital!5e0!3m2!1sen!2sin!4v1691500000000"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <strong>Lalith Heart & Lungs Hospital</strong>
+      <div style="font-size:13px;color:#cfeff6">Meka Vari Complex, Narsapur • +91 92814 69455</div>
+    </div>
+    <div style="font-size:13px;color:#cfeff6">&copy; 2025 Lalith Heart and Lungs Hospital</div>
+  </div>
+</footer>
+
+<!-- WhatsApp floating -->
+<div class="whatsapp">
+  <a href="https://wa.me/919281469455" target="_blank">Chat on WhatsApp</a>
+</div>
+
+<script>
+  function scrollToId(e,id){e.preventDefault();document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});}
+
+  // Form submit handler - shows success message and resets form
+  const form = document.getElementById('contactForm');
+  if(form){
+    form.addEventListener('submit', async (ev)=>{
+      ev.preventDefault();
+      const data = new FormData(form);
+      try{
+        const res = await fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}});
+        if(res.ok){
+          alert('Thank you — your appointment request was sent. We will contact you soon.');
+          form.reset();
+        } else {
+          alert('There was a problem sending your request. Please try WhatsApp or Call us.');
+        }
+      }catch(err){
+        alert('Network error — please try WhatsApp or Call us.');
+      }
+    });
+  }
+</script>
+</body>
+</html>
